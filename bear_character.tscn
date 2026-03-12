@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cvcy76x1s4hly"]
+
+[ext_resource type="Script" uid="uid://cavg0jwox7gxd" path="res://PlayerBear.gd" id="1_67o6u"]
+[ext_resource type="PackedScene" uid="uid://dd15odvofj8ww" path="res://assets/polar-bear/source/Oso polar.glb" id="2_p0q5p"]
+
+[node name="PlayerBear_" type="Node3D" unique_id=1374920770]
+script = ExtResource("1_67o6u")
+
+[node name="Oso polar" parent="." unique_id=939479654 instance=ExtResource("2_p0q5p")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 6.225705e-05, 0.003967002, 0.021236386)

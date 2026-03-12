@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://clb31dmued1da"]
+
+[sub_resource type="SystemFont" id="SystemFont_o0ufh"]
+subpixel_positioning = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_2sng1"]
+font = SubResource("SystemFont_o0ufh")
+
+[node name="Control" type="Control" unique_id=1696049391]
+layout_mode = 3
+anchor_right = 0.71000004
+anchor_bottom = 0.19600001
+offset_right = -0.51416016
+offset_bottom = -0.008003235
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=193322976]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.9480001
+anchor_bottom = 0.24000001
+offset_right = -0.096069336
+offset_bottom = -0.08000183
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1036387642]
+layout_mode = 2
+text = "Make a check!"
+label_settings = SubResource("LabelSettings_2sng1")
+horizontal_alignment = 1
+
+[node name="CriminalButton" type="Button" parent="VBoxContainer" unique_id=1498912681]
+layout_mode = 2
+text = "Roll Criminal"
+
+[node name="BearButton" type="Button" parent="VBoxContainer" unique_id=1194505293]
+layout_mode = 2
+text = "Roll Bear"
+
+[node name="ResultLabel" type="Label" parent="VBoxContainer" unique_id=435914891]
+layout_mode = 2

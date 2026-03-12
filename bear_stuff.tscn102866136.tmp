@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://qc3utdqtgxds"]
+
+[ext_resource type="Script" uid="uid://wjliaaqeb3gm" path="res://BearGame.gd" id="1_b32fl"]
+[ext_resource type="Script" uid="uid://cmfwpkqprrvoy" path="res://FloorGrid.gd" id="2_2plae"]
+[ext_resource type="Script" uid="uid://7x3t8ufc3xgd" path="res://player_camera.gd" id="2_cm6a0"]
+[ext_resource type="Script" uid="uid://dd8j603y5dm5o" path="res://GridManager.gd" id="3_a82m4"]
+[ext_resource type="PackedScene" uid="uid://cvcy76x1s4hly" path="res://bear_character.tscn" id="3_llym6"]
+[ext_resource type="PackedScene" uid="uid://clb31dmued1da" path="res://Roll_Window.tscn" id="4_llym6"]
+[ext_resource type="PackedScene" uid="uid://gg3ursil0f3d" path="res://square_bush.tscn" id="7_t6lab"]
+[ext_resource type="Script" uid="uid://d2odcq0ijtgo0" path="res://RollWindow.gd" id="9_kss1g"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_k57mj"]
+
+[node name="BearGame" type="Node3D" unique_id=509705866]
+script = ExtResource("1_b32fl")
+
+[node name="World" type="Node3D" parent="." unique_id=2028385715]
+
+[node name="Camera3D" type="Camera3D" parent="World" unique_id=172172302]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 4.3673854, 3.6685586, 5.829551)
+fov = 88.3
+script = ExtResource("2_cm6a0")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="World" unique_id=1706952846]
+light_energy = 0.395
+light_angular_distance = 42.77
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World" unique_id=1574903161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0015279055, -0.0039898753, 0.0009862483)
+mesh = SubResource("ImmediateMesh_k57mj")
+script = ExtResource("2_2plae")
+
+[node name="GridWorld" type="Node3D" parent="World" unique_id=2062563380]
+script = ExtResource("3_a82m4")
+
+[node name="PlayerBear_1" parent="World/GridWorld" unique_id=1374920770 instance=ExtResource("3_llym6")]
+
+[node name="PlayerBear_2" parent="World/GridWorld" unique_id=1616232184 instance=ExtResource("3_llym6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.076622784, 0, -0.22834511)
+
+[node name="PlayerBear_3" parent="World/GridWorld" unique_id=2070887776 instance=ExtResource("3_llym6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08813098, 0, -0.27342698)
+
+[node name="PlayerBear_4" parent="World/GridWorld" unique_id=1491392623 instance=ExtResource("3_llym6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16845044, 0, 0.008724786)
+
+[node name="bush_0" parent="World/GridWorld" unique_id=856597429 instance=ExtResource("7_t6lab")]
+
+[node name="UI_Control" type="Control" parent="World" unique_id=1302417066]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 110.0
+offset_bottom = 96.0
+
+[node name="RollWindow" parent="World/UI_Control" unique_id=1696049391 instance=ExtResource("4_llym6")]
+layout_mode = 1
+offset_left = 48.0
+offset_top = 43.0
+offset_right = 47.48584
+offset_bottom = 42.991997
+script = ExtResource("9_kss1g")

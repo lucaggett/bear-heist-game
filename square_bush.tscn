@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://gg3ursil0f3d"]
+
+[ext_resource type="PackedScene" uid="uid://dfnlekymvm3i6" path="res://assets/square-hedge/scene.gltf" id="1_7wnbk"]
+[ext_resource type="Script" uid="uid://c5261osvw1qyb" path="res://assets/square-hedge/GridObstacle.gd" id="2_swhk0"]
+
+[node name="bush_" type="Node3D" unique_id=856597429]
+
+[node name="bush_object" parent="." unique_id=766437932 instance=ExtResource("1_7wnbk")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+script = ExtResource("2_swhk0")
